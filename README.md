@@ -19,6 +19,7 @@ I build **sel**, a language for expressing optimization programs, and a toolchai
 
 | Repo | What it is |
 |---|---|
+| [owavefront](https://github.com/tjamescouch/owavefront) | A 3D time-dependent Schrödinger solver in sel, rendered as a probability-density point cloud. The first film shows the Aharonov–Bohm effect. [Watch it live on your GPU](https://tjamescouch.github.io/owavefront/) |
 | [hair-trigger](https://github.com/tjamescouch/hair-trigger) | A 3D WebGPU strategy game played by **simulation agents**, with SEL ballistics, wind and shallow-water physics |
 | [bigbabytalk](https://github.com/tjamescouch/bigbabytalk) / [babytalk](https://github.com/tjamescouch/babytalk) | Transformer language models written in pure sel |
 | [kindera](https://github.com/tjamescouch/kindera) | Companion and developmental harness for BigBabyTalk |
