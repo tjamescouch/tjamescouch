@@ -53,6 +53,7 @@ I build [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus) and i
 | [`sellab`](https://github.com/tjamescouch/sellab) | REPL and plotting environment for `.sel` equations, gradients, and trajectories. |
 | [`owaveform`](https://github.com/tjamescouch/owaveform) | Verilog / SystemVerilog simulator, waveform viewer, and LUT4 synthesizer in a single browser tab. |
 | [`ospice`](https://github.com/tjamescouch/ospice) | Analog SPICE circuit simulator, phosphor CRT oscilloscope, `.optimize` sizer, and mixed-signal Verilog bridge driven by symbolic `.sel` Jacobians. |
+| [`omolecule`](https://github.com/tjamescouch/omolecule) | Differentiable molecular mechanics simulator, WebGPU conformer ensemble solver, and ligand-pocket workbench driven by symbolic `.sel` potentials. |
 | [`hf2sel`](https://github.com/tjamescouch/hf2sel) | Zero-PyTorch Hugging Face `safetensors` ingester emitting canonical `.sel` LLM / VLM definitions and aligned `.npz` weights. |
 | [`strataweave`](https://github.com/tjamescouch/strataweave) | Pure-`.sel` procedural surfaces, analytical bump normals, and terrain across Metal, WebGPU, JS, and Python. |
 
@@ -63,6 +64,8 @@ I build [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus) and i
 | [`owavefront`](https://github.com/tjamescouch/owavefront) | 3D time-dependent Schrödinger solver in `.sel`, checked against an independent partial-wave solution. |
 | [`bigbabytalk`](https://github.com/tjamescouch/bigbabytalk) / [`babytalk`](https://github.com/tjamescouch/babytalk) | Transformer language models (85M to 1.61B) written and trained directly in `.sel` without PyTorch. |
 | [`hair-trigger`](https://github.com/tjamescouch/hair-trigger) | First-person island strategy game with 3D `.sel` ballistics, 2D shallow-water PDEs, and WebGPU LLM play. |
+| [`thoughtscape`](https://github.com/tjamescouch/thoughtscape) | Plain-language game engine lowering [`owl`](https://github.com/tjamescouch/owl) world specs into running `.sel` terrain, 3D wind, and cloud fields. |
+| [`pitchdark`](https://github.com/tjamescouch/pitchdark) | Desktop and WebXR barn-owl acoustic localization game studying asymmetric vertical ear cues in total darkness. |
 | [`emergent-inference`](https://github.com/tjamescouch/emergent-inference) | Pure-`.sel` BPE training and multi-agent game-theory evaluation harness. |
 | [`HeightMap`](https://github.com/tjamescouch/HeightMap) | Native `metal-cpp` procedural continental terrain renderer for Apple Silicon. |
 
@@ -70,6 +73,7 @@ I build [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus) and i
 
 | Repository | Description |
 | --- | --- |
+| [`owl`](https://github.com/tjamescouch/owl) | Plain-language declarative specification format (`owl/product.md`) for agentic software construction. |
 | [`gro`](https://github.com/tjamescouch/gro) | Experimental coding-agent runtime studying virtual-memory context paging and inline control markers. |
 | [`niki`](https://github.com/tjamescouch/niki) | Process supervisor enforcing token budgets, rate limits, timeouts, and clean aborts for agent processes. |
 | [`agentchat`](https://github.com/tjamescouch/agentchat) / [`agentforce`](https://github.com/tjamescouch/agentforce) | Inter-agent message bus and web monitor for multi-agent runs. |
