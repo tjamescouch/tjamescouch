@@ -87,11 +87,11 @@ I am building [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus)
       <sub>3D island artillery testbed running <code>.sel</code> wind-field ballistics, shallow-water waves, and sheared 3D cloud fields in the browser, with raw camera-pixel hooks for small WebGPU vision models.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/tjamescouch/strataweave">
+      <a href="https://tjamescouch.github.io/strataweave/">
         <img src="assets/strataweave.jpg" alt="strataweave — procedural differential silk manifold with analytical tangent-space surface normals" width="100%" />
       </a>
       <br/>
-      <a href="https://github.com/tjamescouch/strataweave"><b>strataweave</b></a> · <a href="https://github.com/tjamescouch/thoughtscape"><b>thoughtscape</b></a> · <a href="https://tjamescouch.github.io/pitchdark/"><b>pitchdark</b></a><br/>
+      <a href="https://github.com/tjamescouch/strataweave"><b>strataweave</b></a> · <a href="https://tjamescouch.github.io/strataweave/">live studio</a> · <a href="https://github.com/tjamescouch/thoughtscape"><b>thoughtscape</b></a> · <a href="https://tjamescouch.github.io/pitchdark/"><b>pitchdark</b></a><br/>
       <sub>Procedural <code>.sel</code> heightfields and analytical surface normals (<code>-∇h</code>) for fabrics, caustics, and terrain, alongside <a href="https://github.com/tjamescouch/owl"><code>owl</code></a>-driven world experiments (<code>thoughtscape</code> ridge lift; <code>pitchdark</code> binaural localization).</sub>
     </td>
   </tr>
@@ -113,11 +113,45 @@ I am building [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus)
       <sub>Exploratory LIF / Izhikevich spiking sheet with pair-based STDP eligibility traces and phasic reward pulses packed into 16-byte WebGPU synapse buffers.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tjamescouch.github.io/ofinance/">
+        <img src="assets/ofinance.png" alt="ofinance — 65,536 simulated price paths beside the Fokker–Planck density, with prices and Greeks for an iron condor" width="100%" />
+      </a>
+      <br/>
+      <a href="https://github.com/tjamescouch/ofinance"><b>ofinance</b></a> · <a href="https://tjamescouch.github.io/ofinance/">live workbench</a><br/>
+      <sub>65,536 price paths against the Fokker–Planck density. Prices tested against <code>QuantLib</code>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tjamescouch.github.io/ologic/">
+        <img src="assets/ologic.png" alt="ologic — waveforms of an Ising annealer across 4,096 lanes, with the share that has reached the ground state" width="100%" />
+      </a>
+      <br/>
+      <a href="https://github.com/tjamescouch/ologic"><b>ologic</b></a> · <a href="https://tjamescouch.github.io/ologic/">live simulator</a><br/>
+      <sub>One Verilog design, 4,096 runs at once. Tested against Icarus Verilog.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tjamescouch.github.io/exactus/">
+        <img src="assets/exactus.png" alt="exactus — a seven-segment truth table with don't-care rows, its Walsh spectrum, and the recovered gate schematic" width="100%" />
+      </a>
+      <br/>
+      <a href="https://github.com/tjamescouch/exactus"><b>exactus</b></a> <i>(experimental)</i> · <a href="https://tjamescouch.github.io/exactus/">live workbench</a><br/>
+      <sub>A partial truth table in, gates and Verilog out.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tjamescouch.github.io/kindera/">
+        <img src="assets/kindera.png" alt="kindera — a weight-matrix scanner on the left and a chat with a small language model on the right" width="100%" />
+      </a>
+      <br/>
+      <a href="https://github.com/tjamescouch/kindera"><b>kindera</b></a> <i>(experimental)</i> · <a href="https://tjamescouch.github.io/kindera/">live chat and scanner</a><br/>
+      <sub>Chat with a small language model while looking at its weights.</sub>
+    </td>
+  </tr>
 </table>
 
 ## Also in Progress
 
-- **[`ofinance`](https://github.com/tjamescouch/ofinance)** — Prototype Itô SDE / Fokker–Planck PDE option-pricing and vol-surface calibration sandbox tested against `QuantLib`.
-- **[`ologic`](https://github.com/tjamescouch/ologic)** — Exploring 32-lane-per-`u32` bit-parallel WebGPU WGSL sweeps for synchronous Verilog netlists.
 - **[`owl`](https://github.com/tjamescouch/owl)** & **[`omnicompile`](https://github.com/tjamescouch/omnicompile)** — One-page markdown spec convention (`owl/product.md`) and notes on the `.sel` → CPU / GPU / RTL / WebGPU workflow.
-- **[`exactus`](https://github.com/tjamescouch/exactus)**, **[`emergent-inference`](https://github.com/tjamescouch/emergent-inference)**, **[`gro`](https://github.com/tjamescouch/gro)** — Unproven research prototypes: fitting low-degree $\pm 1$ polynomials to partial truth tables, split-premise communication games, and virtual-memory context paging for coding agents.
+- **[`emergent-inference`](https://github.com/tjamescouch/emergent-inference)**, **[`gro`](https://github.com/tjamescouch/gro)** — Unproven research prototypes: split-premise communication games, and virtual-memory context paging for coding agents.
