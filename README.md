@@ -20,11 +20,19 @@ I build [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus) and i
       </a>
       <br/>
       <a href="https://github.com/tjamescouch/hair-trigger"><b>hair-trigger</b></a> · <a href="https://tjamescouch.github.io/hair-trigger/">play in browser</a><br/>
-      <sub>Two island bases trading ballistic salvos from first-person ground level and recon drones against an 85M transformer running on WebGPU, over 3D <code>.sel</code> ballistics and 2D shallow-water currents.</sub>
+      <sub>Two island bases trading ballistic salvos from first-person ground level and VR recon drones against WebGPU vision-language models, over 3D <code>.sel</code> ballistics and 2D shallow-water currents.</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://tjamescouch.github.io/ospice/">
+        <img src="assets/ospice.png" alt="ospice — monochrome IEEE schematic and 2,048-circuit WebGPU Monte Carlo phosphor oscilloscope traces" width="100%" />
+      </a>
+      <br/>
+      <a href="https://github.com/tjamescouch/ospice"><b>ospice</b></a> · <a href="https://tjamescouch.github.io/ospice/">open oscilloscope</a><br/>
+      <sub>Browser-native analog SPICE simulator and phosphor CRT oscilloscope driven by symbolic semiconductor Jacobians in <code>sel/devices.sel</code>, with point-to-probe schematics, <code>.optimize</code> sizing, WebGPU Monte Carlo, and 250-deck <code>ngspice</code> CI verification.</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://tjamescouch.github.io/owaveform/">
         <img src="assets/owaveform-cpu.png" alt="owaveform simulating an unmodified single-cycle Harvard CPU matching Icarus Verilog" width="100%" />
       </a>
@@ -44,6 +52,8 @@ I build [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus) and i
 | [`sel2rtl`](https://github.com/tjamescouch/sel2rtl) | Lowers `.sel` recurrences, controllers, and attention blocks into Q-format fixed-point Verilog RTL. |
 | [`sellab`](https://github.com/tjamescouch/sellab) | REPL and plotting environment for `.sel` equations, gradients, and trajectories. |
 | [`owaveform`](https://github.com/tjamescouch/owaveform) | Verilog / SystemVerilog simulator, waveform viewer, and LUT4 synthesizer in a single browser tab. |
+| [`ospice`](https://github.com/tjamescouch/ospice) | Analog SPICE circuit simulator, phosphor CRT oscilloscope, `.optimize` sizer, and mixed-signal Verilog bridge driven by symbolic `.sel` Jacobians. |
+| [`hf2sel`](https://github.com/tjamescouch/hf2sel) | Zero-PyTorch Hugging Face `safetensors` ingester emitting canonical `.sel` LLM / VLM definitions and aligned `.npz` weights. |
 | [`strataweave`](https://github.com/tjamescouch/strataweave) | Pure-`.sel` procedural surfaces, analytical bump normals, and terrain across Metal, WebGPU, JS, and Python. |
 
 ## Solvers & Models
