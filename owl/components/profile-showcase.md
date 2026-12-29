@@ -4,8 +4,9 @@ presents the visual gallery and concise repository index on `github.com/tjamesco
 
 ## state
 
-- twelve-panel visual grid (`assets/*.png`, `assets/*.jpg`): 2x6 dark-mode instrument showcase leading with compilers, formal hardware, and verified PDE/circuit/molecular solvers, followed by live WebGPU `.sel` transformers, 3D worlds, and clearly labeled `(experimental)` neural sandboxes
-- four-bullet *Also in Progress* footer covering `ofinance`, `ologic`, `owl` / `omnicompile`, and early research prototypes (`exactus`, `emergent-inference`, `gro`)
+- introduction to `sel` with a two-line example, install command, and links to the tour and cheat sheet
+- six-panel visual grid (`assets/*.png`, `assets/*.jpg`): `sel2rtl` / `owaveform`, `sel2metal`, `ospice`, `owavefront`, `omolecule`, `babytalk`
+- *More projects* list covering every other featured repository in one line each, with `(experimental)` labels on unproven prototypes
 
 ## capabilities
 
