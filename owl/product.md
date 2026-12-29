@@ -4,7 +4,7 @@ public github profile showcase and visual index of the selection calculus (`sel`
 
 ## components
 
-- [profile-showcase](components/profile-showcase.md) - six-panel visual hero grid and categorized repository ledger ordered by cognitive depth
+- [profile-showcase](components/profile-showcase.md) - `sel` introduction, six-panel visual grid, and categorized one-line project list
 
 ## constraints
 
