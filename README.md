@@ -4,6 +4,10 @@ Software developer · Neo Financial · Calgary, AB · [LinkedIn](https://www.lin
 
 I'm building [**sel**](https://github.com/tjamescouch/sel) (Selection Calculus), a small language for optimization. You write down what you want chosen, much as you would on paper, and sel solves it and reports how far to trust the answer.
 
+```math
+\hat w \;=\; \arg\min_{w}\ \lVert y - Xw\rVert^2
+```
+
 ```
 fit = @ ||y - X ?w||^2     -- choose w to minimise the residual
 fit via lbfgs              -- optional: how to solve it
