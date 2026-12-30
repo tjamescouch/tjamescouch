@@ -91,7 +91,7 @@ The same language can also be compiled to GPU code and hardware. These projects 
 - [**orobotics**](https://github.com/tjamescouch/orobotics): robot-arm control under uncertainty, a prototype ([live](https://tjamescouch.github.io/orobotics/))
 - [**hair-trigger**](https://github.com/tjamescouch/hair-trigger): an island artillery game with simulated wind and water ([play](https://tjamescouch.github.io/hair-trigger/))
 - [**strataweave**](https://github.com/tjamescouch/strataweave): procedural fabrics, water and terrain ([live](https://tjamescouch.github.io/strataweave/))
-- [**thoughtscape**](https://github.com/tjamescouch/thoughtscape) and [**pitchdark**](https://github.com/tjamescouch/pitchdark): a game engine, and a world where you are an owl ([play pitchdark](https://tjamescouch.github.io/pitchdark/))
+- [**thoughtscape**](https://github.com/tjamescouch/thoughtscape) and [**pitchdark**](https://github.com/tjamescouch/pitchdark): a game engine ([fly its kite](https://tjamescouch.github.io/thoughtscape/examples/kite/)), and a world where you are an owl ([play pitchdark](https://tjamescouch.github.io/pitchdark/))
 - [**babys-first-tensors**](https://github.com/tjamescouch/babys-first-tensors): a picture book about tensors, with a toy to play with on every page ([read](https://tjamescouch.github.io/babys-first-tensors/))
 
 **Language models**
