@@ -76,6 +76,18 @@ The same language can also be compiled to GPU code and hardware. These projects 
       <sub>Watch a tiny transformer learn to write stories from scratch in your browser tab.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tjamescouch/oleaner"><img src="assets/oleaner.png" alt="oleaner annealing a Lean 4 proof from energy 209 down to 119" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/oleaner"><b>oleaner</b></a><br/>
+      <sub>Simulated annealing over Lean 4 proofs. Every proposed cut or shared lemma is checked by the Lean kernel before it is kept.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tjamescouch.github.io/strataweave/"><img src="assets/strataweave.jpg" alt="strataweave procedural fabrics, water and terrain in the browser" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/strataweave"><b>strataweave</b></a> · <a href="https://tjamescouch.github.io/strataweave/">open it</a><br/>
+      <sub>Procedural fabrics, water and terrain woven from layered fields in your browser tab.</sub>
+    </td>
+  </tr>
 </table>
 
 ## More projects
