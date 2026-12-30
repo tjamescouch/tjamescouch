@@ -4,7 +4,7 @@ public github profile showcase and visual index of the selection calculus (`sel`
 
 ## components
 
-- [profile-showcase](components/profile-showcase.md) - `sel` introduction, six-panel visual grid, and categorized one-line project list
+- [profile-showcase](components/profile-showcase.md) - `sel` introduction, two-column picture grid, and categorized one-line project list
 
 ## constraints
 
