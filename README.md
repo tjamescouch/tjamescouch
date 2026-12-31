@@ -81,7 +81,7 @@ fit = @ ||y - X ?w||^2     -- choose w to minimise the residual
     <td width="33%" valign="top">
       <a href="https://tjamescouch.github.io/owaveform/"><img src="assets/card-owaveform.jpg" alt="owaveform simulating a single-cycle CPU" width="100%" /></a><br/>
       <a href="https://github.com/tjamescouch/owaveform"><b>owaveform</b></a><br/>
-      <sub>Paste Verilog and read the waveforms. A demo circuit is loaded: press <i>Add top signals</i> to see it run. Checked against Icarus Verilog.</sub>
+      <sub>Paste Verilog and read the waveforms. It opens on a demo circuit with its waves drawn. Checked against Icarus Verilog.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://tjamescouch.github.io/owavefront/"><img src="assets/card-owavefront.jpg" alt="A quantum wave packet splitting around a magnetic flux tube" width="100%" /></a><br/>
@@ -91,7 +91,7 @@ fit = @ ||y - X ?w||^2     -- choose w to minimise the residual
     <td width="33%" valign="top">
       <a href="https://tjamescouch.github.io/hair-trigger/"><img src="assets/card-hair-trigger.jpg" alt="Two snowy islands in the hair-trigger artillery game" width="100%" /></a><br/>
       <a href="https://github.com/tjamescouch/hair-trigger"><b>hair-trigger</b></a><br/>
-      <sub>An island artillery game with simulated wind and water. Downloads an AI model before you play.</sub>
+      <sub>An island artillery game with simulated wind and water. Press <i>Quick game</i> to start right away.</sub>
     </td>
   </tr>
 </table>
