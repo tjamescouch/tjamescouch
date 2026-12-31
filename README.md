@@ -13,6 +13,10 @@
 
 You write down what you want chosen, much as you would on paper. sel solves it and reports how far to trust the answer. The same language also compiles to GPU code, through [sel2metal](https://github.com/tjamescouch/sel2metal), and to Verilog, through [sel2rtl](https://github.com/tjamescouch/sel2rtl).
 
+```math
+\mathrm{fit} = \arg\min_{w}\ \|y - Xw\|^2
+```
+
 ```
 fit = @ ||y - X ?w||^2     -- choose w to minimise the residual
 ```
@@ -41,43 +45,9 @@ fit = @ ||y - X ?w||^2     -- choose w to minimise the residual
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://tjamescouch.github.io/owaveform/"><img src="assets/card-owaveform.jpg" alt="owaveform simulating a single-cycle CPU" width="100%" /></a><br/>
-      <a href="https://github.com/tjamescouch/owaveform"><b>owaveform</b></a><br/>
-      <sub>Paste Verilog, press run, read the waveforms. Checked against Icarus Verilog.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://tjamescouch.github.io/ospice/"><img src="assets/card-ospice.jpg" alt="ospice schematic and oscilloscope traces" width="100%" /></a><br/>
-      <a href="https://github.com/tjamescouch/ospice"><b>ospice</b></a><br/>
-      <sub>A circuit simulator with an oscilloscope. Tested against ngspice.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://tjamescouch.github.io/owavefront/"><img src="assets/card-owavefront.jpg" alt="A quantum wave packet splitting around a magnetic flux tube" width="100%" /></a><br/>
-      <a href="https://github.com/tjamescouch/owavefront"><b>owavefront</b></a><br/>
-      <sub>A quantum wave splits around a magnetic field it never touches, and still feels it.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://tjamescouch.github.io/omolecule/"><img src="assets/card-omolecule.jpg" alt="omolecule showing aspirin and a torsion scan" width="100%" /></a><br/>
-      <a href="https://github.com/tjamescouch/omolecule"><b>omolecule</b></a><br/>
-      <sub>Bend and twist molecules. sel derives the forces. Tested against RDKit.</sub>
-    </td>
-    <td width="33%" valign="top">
       <a href="https://tjamescouch.github.io/strataweave/"><img src="assets/card-strataweave.jpg" alt="An iridescent procedural silk surface" width="100%" /></a><br/>
       <a href="https://github.com/tjamescouch/strataweave"><b>strataweave</b></a><br/>
       <sub>Fabrics, water and terrain made from formulas.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://tjamescouch.github.io/hair-trigger/"><img src="assets/card-hair-trigger.jpg" alt="Two snowy islands in the hair-trigger artillery game" width="100%" /></a><br/>
-      <a href="https://github.com/tjamescouch/hair-trigger"><b>hair-trigger</b></a><br/>
-      <sub>An island artillery game with simulated wind and water.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://tjamescouch.github.io/babytalk/"><img src="assets/card-babytalk.jpg" alt="babytalk training a small transformer in the browser" width="100%" /></a><br/>
-      <a href="https://github.com/tjamescouch/babytalk"><b>babytalk</b></a><br/>
-      <sub>Watch a tiny transformer learn to write stories from scratch.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://tjamescouch.github.io/thoughtscape/examples/kite/"><img src="assets/card-thoughtscape.jpg" alt="A kite flying over green hills" width="100%" /></a><br/>
@@ -88,6 +58,40 @@ fit = @ ||y - X ?w||^2     -- choose w to minimise the residual
       <a href="https://tjamescouch.github.io/babys-first-tensors/"><img src="assets/card-babys-first-tensors.jpg" alt="A picture-book landscape with a kite, a fox and a patchwork hill" width="100%" /></a><br/>
       <a href="https://github.com/tjamescouch/babys-first-tensors"><b>babys-first-tensors</b></a><br/>
       <sub>A picture book about tensors, with a toy on every page.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://tjamescouch.github.io/ospice/"><img src="assets/card-ospice.jpg" alt="ospice schematic and oscilloscope traces" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/ospice"><b>ospice</b></a><br/>
+      <sub>A circuit simulator with an oscilloscope. Tested against ngspice.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tjamescouch.github.io/omolecule/"><img src="assets/card-omolecule.jpg" alt="omolecule showing aspirin and a torsion scan" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/omolecule"><b>omolecule</b></a><br/>
+      <sub>Bend and twist molecules. sel derives the forces. Tested against RDKit.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tjamescouch.github.io/babytalk/"><img src="assets/card-babytalk.jpg" alt="babytalk training a small transformer in the browser" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/babytalk"><b>babytalk</b></a><br/>
+      <sub>Watch a tiny transformer learn to write stories from scratch.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://tjamescouch.github.io/owaveform/"><img src="assets/card-owaveform.jpg" alt="owaveform simulating a single-cycle CPU" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/owaveform"><b>owaveform</b></a><br/>
+      <sub>Paste Verilog and read the waveforms. A demo circuit is loaded: press <i>Add top signals</i> to see it run. Checked against Icarus Verilog.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tjamescouch.github.io/owavefront/"><img src="assets/card-owavefront.jpg" alt="A quantum wave packet splitting around a magnetic flux tube" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/owavefront"><b>owavefront</b></a><br/>
+      <sub>A quantum wave splits around a magnetic field it never touches, and still feels it. Watch for the stripes that form behind it.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tjamescouch.github.io/hair-trigger/"><img src="assets/card-hair-trigger.jpg" alt="Two snowy islands in the hair-trigger artillery game" width="100%" /></a><br/>
+      <a href="https://github.com/tjamescouch/hair-trigger"><b>hair-trigger</b></a><br/>
+      <sub>An island artillery game with simulated wind and water. Downloads an AI model before you play.</sub>
     </td>
   </tr>
 </table>

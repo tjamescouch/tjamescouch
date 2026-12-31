@@ -1,6 +1,6 @@
 """Banner and avatar art. Thousands of points start at random and roll downhill on an
 energy landscape; each one ends in the minimum it picks. Every step runs through ocompute.
-Usage: python field.py banner|avatar   (banner needs Outfit.ttf beside it, from google/fonts)"""
+Usage: python field.py banner|avatar   (banner needs Syne.ttf beside it, from google/fonts)"""
 import sys, numpy as np, ocompute as oc
 from PIL import Image, ImageDraw, ImageFont
 from scipy.ndimage import gaussian_filter
@@ -51,17 +51,18 @@ DARK = ["#fff3c4","#ffb259","#f0605f","#b03a8c","#5b3fb0","#2d4a9e","#1f3a6e"]
 LIGHT = ["#e8560a","#e8443f","#c22d6e","#8a2f9a","#5141b4","#3f66c4","#7fa3dc"]
 
 def wordmark(W, H, text, size, track):
-    """Letter mask, and a soft halo that quiets the lines around it. Font: Outfit (OFL), from google/fonts."""
-    f = ImageFont.truetype("Outfit.ttf", size); f.set_variation_by_axes([500])
-    w = [f.getlength(c) + track for c in text]; m = Image.new("L", (W, H)); d = ImageDraw.Draw(m); x = (W - sum(w) + track)/2
+    """Letter mask, and a soft halo that quiets the lines around it. Font: Syne (OFL), from google/fonts."""
+    f = ImageFont.truetype("Syne.ttf", size); f.set_variation_by_axes([700])
+    w = [f.getlength(c+n) - f.getlength(n) + track for c, n in zip(text, text[1:]+" ")]
+    m = Image.new("L", (W, H)); d = ImageDraw.Draw(m); x = (W - sum(w) + track)/2
     for c, dx in zip(text, w): d.text((x, H/2 + size*.27), c, font=f, fill=255, anchor="ls"); x += dx
-    M = np.asarray(m)/255; halo = gaussian_filter(M, size*.16); halo /= halo.max()
+    M = np.asarray(m)/255; halo = gaussian_filter(M, 20*SS); halo /= halo.max()
     return M, np.clip(halo*1.7, 0, 1)*.9
 
 def paint(D, T, name, gain, core, text=None):
     A = np.log1p(D*gain); A /= np.quantile(A[A>0], .985); A = np.clip(A, 0, 1)**1.05
     M = halo = np.zeros_like(D)
-    if text: M, halo = wordmark(D.shape[1], D.shape[0], text, 128*SS, 10*SS)
+    if text: M, halo = wordmark(D.shape[1], D.shape[0], text, 124*SS, 0)
     A = A*(1 - halo)
     glow = gaussian_filter(np.minimum(D, np.quantile(D,.999)), core); glow /= glow.max()
     bg = np.array([13,17,23])/255; I = bg + (ramp(T, DARK)-bg)*A[...,None] + glow[...,None]*np.array([1,.55,.25])*.35*(1-halo[...,None])
