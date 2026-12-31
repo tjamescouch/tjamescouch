@@ -1,7 +1,11 @@
-<a href="https://github.com/tjamescouch/thoughtscape"><picture>
+<p>
+<a href="https://github.com/tjamescouch/thoughtscape">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg" />
   <img src="assets/banner-light.jpg" alt="thoughtscape, written across thousands of glowing paths that curve into six minima" width="100%" />
-</picture></a>
+</picture>
+</a>
+</p>
 
 <sub>5,200 points start at random and roll downhill, and each ends in the minimum it picks. Computed with <a href="https://github.com/tjamescouch/ocompute">ocompute</a> (<a href="assets/field.py">source</a>).</sub>
 
