@@ -1,8 +1,8 @@
 """Banner and avatar art. Thousands of points start at random and roll downhill on an
 energy landscape; each one ends in the minimum it picks. Every step runs through ocompute.
-Usage: python field.py banner|avatar"""
+Usage: python field.py banner|avatar   (banner needs Outfit.ttf beside it, from google/fonts)"""
 import sys, numpy as np, ocompute as oc
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 from scipy.ndimage import gaussian_filter
 f4 = np.float32
 E = lambda k, x: oc.unary(k, x)
@@ -24,8 +24,15 @@ def descend(W, H, wells, n, steps, seed, h, spin, pad=.1):
         out = step.on("cpu")(x[:,None], y[:,None], *a)
         if i == 0: print(out.verify())
         v = np.asarray(out.value); x, y = (x - v[0]).astype(f4), (y - v[1]).astype(f4); P.append(np.stack([x, y]))
+        if np.abs(v).max() < .005: break                # every point has stopped
     P = np.stack(P); d = np.sqrt((P[:,0,:,None]-c[:,0])**2 + (P[:,1,:,None]-c[:,1])**2).min(2)
     return P, d
+
+def arrived(P):
+    """Every path must have stopped, and only at the six minima."""
+    v = np.hypot(*(P[-1]-P[-2])).max(); ends = np.unique(np.round(P[-1].T/8), axis=0)
+    from scipy.cluster.hierarchy import fclusterdata
+    k = fclusterdata(ends, 5, "distance").max(); print("largest last step", v, "px; distinct end points", k); print("steps", len(P)-1); assert v < .01 and k == 6
 
 def ramp(t, cols):
     c = np.array([[int(h[i:i+2],16)/255 for i in (1,3,5)] for h in cols]); u = np.clip(t,0,1)*(len(c)-1); i = np.minimum(u.astype(int), len(c)-2)
@@ -43,12 +50,24 @@ def splat(P, d, W, H, reach):
 DARK = ["#fff3c4","#ffb259","#f0605f","#b03a8c","#5b3fb0","#2d4a9e","#1f3a6e"]
 LIGHT = ["#e8560a","#e8443f","#c22d6e","#8a2f9a","#5141b4","#3f66c4","#7fa3dc"]
 
-def paint(D, T, name, gain, core):
+def wordmark(W, H, text, size, track):
+    """Letter mask, and a soft halo that quiets the lines around it. Font: Outfit (OFL), from google/fonts."""
+    f = ImageFont.truetype("Outfit.ttf", size); f.set_variation_by_axes([500])
+    w = [f.getlength(c) + track for c in text]; m = Image.new("L", (W, H)); d = ImageDraw.Draw(m); x = (W - sum(w) + track)/2
+    for c, dx in zip(text, w): d.text((x, H/2 + size*.27), c, font=f, fill=255, anchor="ls"); x += dx
+    M = np.asarray(m)/255; halo = gaussian_filter(M, size*.16); halo /= halo.max()
+    return M, np.clip(halo*1.7, 0, 1)*.9
+
+def paint(D, T, name, gain, core, text=None):
     A = np.log1p(D*gain); A /= np.quantile(A[A>0], .985); A = np.clip(A, 0, 1)**1.05
+    M = halo = np.zeros_like(D)
+    if text: M, halo = wordmark(D.shape[1], D.shape[0], text, 128*SS, 10*SS)
+    A = A*(1 - halo)
     glow = gaussian_filter(np.minimum(D, np.quantile(D,.999)), core); glow /= glow.max()
-    bg = np.array([13,17,23])/255; I = bg + (ramp(T, DARK)-bg)*A[...,None] + glow[...,None]*np.array([1,.55,.25])*.35
+    bg = np.array([13,17,23])/255; I = bg + (ramp(T, DARK)-bg)*A[...,None] + glow[...,None]*np.array([1,.55,.25])*.35*(1-halo[...,None])
+    I = I*(1-M[...,None]) + np.array([1,.97,.92])*M[...,None]
     save(I, name+"-dark.jpg")
-    I = 1 - (1-ramp(T, LIGHT))*A[...,None]; save(I, name+"-light.jpg")
+    I = 1 - (1-ramp(T, LIGHT))*A[...,None]; I = I*(1-M[...,None]) + np.array([31,35,40])/255*M[...,None]; save(I, name+"-light.jpg")
 
 def save(I, n):
     im = Image.fromarray((np.clip(I,0,1)*255+.5).astype('u1')); im.resize((im.width//SS, im.height//SS), Image.LANCZOS).save(n, quality=90, optimize=True)
@@ -56,9 +75,9 @@ def save(I, n):
 SS = 2
 if sys.argv[1] == "banner":
     W, H = 1920*SS, 560*SS
-    wells = [(.09,.60,.7,.05),(.27,.27,1.1,.06),(.45,.70,1.8,.08),(.63,.30,.9,.05),(.79,.68,1.3,.07),(.95,.28,.7,.05)]
+    wells = [(.07,.62,.9,.05),(.27,.14,1.1,.06),(.44,.86,1.6,.08),(.62,.13,1.1,.05),(.79,.86,1.3,.07),(.94,.34,.9,.05)]
     wells = [(x*W, y*H, m, r*H*2) for x,y,m,r in wells]
-    P, d = descend(W, H, wells, 5200, 1500, 7, 1.0, .55); D, T = splat(P, d, W, H, .27*W/2); paint(D, T, "banner", 1.2, 14)
+    P, d = descend(W, H, wells, 5200, 9000, 7, 2.0, .55); arrived(P); D, T = splat(P, d, W, H, .27*W/2); paint(D, T, "banner", 2.4, 14, "thoughtscape")
 else:
     W = H = 1000*SS
     P, d = descend(W, H, [(.5*W,.5*H,2,.06*W),(.13*W,.24*H,.35,.03*W),(.88*W,.74*H,.35,.03*W)], 1100, 1900, 3, 1.0, .8, .15)
